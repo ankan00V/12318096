@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import dotenv from 'dotenv';
 import axios from 'axios';
 import { Log } from '../../logging_middleware/src/logger';

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import axios from "axios";
 import { BASE_URL, AUTH_TOKEN } from "./constants";
 import { LogPayload } from "./types";
